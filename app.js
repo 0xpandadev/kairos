@@ -931,7 +931,7 @@ const state = {
   filter: "all",
   language: localStorage.getItem("kairosLanguage") || "ja",
   moments: kairosMoments,
-  selectedBrief: "2026-W48"
+  selectedBrief: "2026-W49"
 };
 
 const translations = {
@@ -1482,6 +1482,29 @@ weeklyBriefs[0] = {
   futureReceipt:
     "1M: ARK rotation persistence. 3M: agent-led traffic and service-margin evidence. 6M: defense autonomy contracts and rerating."
 };
+
+weeklyBriefs.unshift({
+  id: "2026-W49",
+  title: "KAIROS Weekly 2026-W49",
+  dateRange: "2026-11-23 to 2026-11-29",
+  status: "frozen 2026-11-30",
+  thesis:
+    "W49 extended selective receipt-seeking rather than a broad risk-on reset: Anthropic remained a cross-fund access point, while ARKK and ARKG concentrated on precision-medicine data and gene-editing names and kept adding SpaceX. Crypto wrappers, Illumina, Shopify, BYD and other liquid exposures supplied visible funding-side sells.",
+  moments: ["ARK Risk-on Rebuild", "Compute to Power Bottleneck", "Defense Autonomy"],
+  capitalFlow:
+    "The current fact base contains 52 official notification rows dated Nov. 23, Nov. 25 and Nov. 27: 33 buys and 19 sells. ANT was bought across ARKF, ARKG, ARKK, ARKQ, ARKW and ARKX on Nov. 25. ARKK and ARKG repeatedly added CRSP, BEAM, RXRX, TWST, ARCT, WGS, TEM and NTRA, while ARKK also bought SPCX. ETHQ.U and SOLQ.U were sold across ARKF and ARKW, with ILMN, SHOP, BYDDY, HOOD, BLSH, NFLX, SPOT and RBLX among the visible funding-side sells. Full weekly dollar net flow is unverified.",
+  mapRead:
+    "The market map is moving from a single AI-capex story toward access and evidence layers: model distribution through ANT, data and therapeutic workflow exposure through precision medicine, and physical deployment through SPCX and KDK. The hidden constraint is conversion from portfolio row to operating receipt—customer adoption, utilization, clinical or diagnostic throughput, contracts, production and cash—not the number of tickers purchased.",
+  watchNext: [
+    "ANT persistence, public-company economics and evidence of model distribution or monetization",
+    "CRSP, BEAM, RXRX, TWST, ARCT, WGS, TEM and NTRA follow-through, clinical or diagnostic receipts and cash runway",
+    "SPCX and KDK deployment, contract and production evidence",
+    "whether ETHQ.U, SOLQ.U, ILMN, SHOP and other liquid names remain the funding sleeve",
+    "whether ARKK/ARKG concentration broadens into other funds or remains a narrow rebalance"
+  ],
+  futureReceipt:
+    "1M: recheck ANT, precision-medicine names and SPCX persistence in the same funds, plus operating disclosures. 3M: test model distribution, clinical or diagnostic adoption, space/autonomy contracts and utilization. 6M: determine whether this was repeatable receipt-seeking allocation or temporary fund rebalancing."
+});
 
 weeklyBriefs.unshift({
   id: "2026-W48",
