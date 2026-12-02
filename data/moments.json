@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-01",
   "product": "KAIROS",
   "tagline": "The moment before consensus.",
   "watchUniverse": [
@@ -68,6 +68,23 @@
     }
   ],
   "capitalActions": [
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKF","ticker":"HOOD","action":"Buy","sizeValue":"82708 shares","weightChange":"0.7916% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF buy of Robinhood Markets, Inc. on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKF","ticker":"GOOG","action":"Buy","sizeValue":"27177 shares","weightChange":"1.0312% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF buy of Alphabet Inc. on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKF","ticker":"NVDA","action":"Sell","sizeValue":"2500 shares","weightChange":"0.0504% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of NVIDIA Corporation on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKF","ticker":"CRWD","action":"Sell","sizeValue":"1378 shares","weightChange":"0.0412% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of CrowdStrike Holdings, Inc. on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKF","ticker":"KSPI","action":"Sell","sizeValue":"36432 shares","weightChange":"0.4206% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of Kaspi.kz AO on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKF","ticker":"PLTR","action":"Sell","sizeValue":"6604 shares","weightChange":"0.1539% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of Palantir Technologies Inc. on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKG","ticker":"BEAM","action":"Buy","sizeValue":"368 shares","weightChange":"0.0006% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKG buy of Beam Therapeutics Inc. on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKG","ticker":"ARCT","action":"Buy","sizeValue":"2133 shares","weightChange":"0.0011% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKG buy of Arcturus Therapeutics Holdings Inc on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKK","ticker":"CRSP","action":"Buy","sizeValue":"2500 shares","weightChange":"0.002% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of CRISPR Therapeutics AG on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKK","ticker":"TWST","action":"Buy","sizeValue":"4847 shares","weightChange":"0.0098% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of Twist Bioscience Corporation on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKK","ticker":"BEAM","action":"Buy","sizeValue":"11219 shares","weightChange":"0.005% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of Beam Therapeutics Inc. on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKK","ticker":"ILMN","action":"Sell","sizeValue":"19285 shares","weightChange":"0.0698% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of Illumina, Inc. on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKW","ticker":"SPCX","action":"Buy","sizeValue":"24458 shares","weightChange":"0.2087% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKW buy of Space Exploration Technologies Corp on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKW","ticker":"TSLA","action":"Sell","sizeValue":"8008 shares","weightChange":"0.2072% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKW sale of Tesla Inc on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKW","ticker":"CRWD","action":"Sell","sizeValue":"17331 shares","weightChange":"0.2474% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKW sale of CrowdStrike Holdings, Inc. on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKW","ticker":"NET","action":"Sell","sizeValue":"13623 shares","weightChange":"0.2788% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKW sale of Cloudflare, Inc. on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-01","manager":"ARK","vehicle":"ARKW","ticker":"PLTR","action":"Sell","sizeValue":"36962 shares","weightChange":"0.4111% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKW sale of Palantir Technologies Inc. on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-11-27","manager":"ARK","vehicle":"ARKG","ticker":"TWST","action":"Buy","sizeValue":"1284 shares","weightChange":"0.0089% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKG buy of Twist Bioscience Corporation on 2026-11-27. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-11-27","manager":"ARK","vehicle":"ARKG","ticker":"BEAM","action":"Buy","sizeValue":"206 shares","weightChange":"0.0003% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKG buy of Beam Therapeutics Inc. on 2026-11-27. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-11-27","manager":"ARK","vehicle":"ARKG","ticker":"ARCT","action":"Buy","sizeValue":"6538 shares","weightChange":"0.0036% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKG buy of Arcturus Therapeutics Holdings Inc on 2026-11-27. Notifications are unreconciled and do not cover all fund activity."},
@@ -12321,6 +12338,27 @@
         "watchlist": ["NVDA", "AVGO", "TSM", "ASML", "TER", "CBRS", "CRWV", "XE", "OKLO", "VRT", "ETN", "GEV", "CEG", "VST", "BE", "SMR", "CORZ", "IREN", "APLD", "KKR", "APO", "BX"],
         "evidence": [
         {
+          "date": "2026-12-01",
+          "source": "ARK Latest Trade File",
+          "type": "official file",
+          "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+          "fact": "December 1 notifications added 17 rows: ARKF bought HOOD and GOOG while selling NVDA, CRWD, KSPI and PLTR; ARKG/ARKK continued the selective BEAM, ARCT, CRSP and TWST basket; ARKW bought SPCX while selling TSLA, CRWD, NET and PLTR. The mixed cross-theme rotation updates the capital tape but does not prove broad risk-on behavior, motive, or net flow; ARK's trade notifications remain unreconciled and incomplete."
+        },
+        {
+          "date": "2026-10-27",
+          "source": "Robinhood Reports Third Quarter 2026 Results",
+          "type": "official company release",
+          "url": "https://investors.robinhood.com/news-releases/news-release-details/robinhood-reports-third-quarter-2026-results",
+          "fact": "Robinhood reported Q3 2026 revenue of $1.42 billion, net deposits of $15.7 billion, 5.2 million Gold subscribers and $396 billion of platform assets, while net income fell 14% year over year to $476 million. This gives the December 1 HOOD buy a current operating anchor but leaves ARK motive and valuation unresolved."
+        },
+        {
+          "date": "2026-10-28",
+          "source": "Alphabet Announces Third Quarter 2026 Results",
+          "type": "official company release",
+          "url": "https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Third-Quarter-2026-Results-2026-FCcqxfIfmh/default.aspx",
+          "fact": "Alphabet reported Q3 2026 revenue of $127.6 billion, up 25% year over year, with operating cash flow of $42.3 billion; management said infrastructure operations, TPU systems and AI investment were major cost drivers. This supports the GOOG add as a scaled AI-platform signal, not proof of ARK motive or valuation support."
+        },
+        {
           "date": "2026-11-27",
           "source": "ARK Latest Trade File",
           "type": "official file",
@@ -13161,9 +13199,30 @@
       "category": "fund-flow",
       "score": 83,
       "review": "1M",
-  "oracleView": "11月20日の確認済み通知では、ANTをARKF・ARKG・ARKK・ARKQ・ARKW・ARKXの6ファンドが買い、ARKK・ARKWではCBRS・CRWV・SPCX、ARKK・ARKWではAMDも買い増す一方、NVDA・AVGO・NET・CRWDなどを一部売っている。AnthropicのIPO完了と同時期の資金移動は新しいAI資本市場の接点を示すが、選択的な再配分であり、広範なリスクオン、取引動機、評価、商業転換は断定できない。",
+  "oracleView": "12月1日の確認済み通知では、ARKFがHOOD・GOOGを買う一方でNVDA・CRWD・KSPI・PLTRを売り、ARKG・ARKKがBEAM・ARCT・CRSP・TWSTを続けて買い、ARKWがSPCXを買いながらTSLA・CRWD・NET・PLTRを売っている。金融レール、AIプラットフォーム、ゲノミクス、宇宙への選択的な再配分は見えるが、広範なリスクオン、取引動機、評価、商業転換は断定できない。",
   "watchlist": ["ABNB", "PLTR", "HOOD", "CRCL", "COIN", "FUTU", "TSLA", "WGS", "KTOS", "NVDA", "GOOG", "GOOGL", "META", "AVGO", "BABA", "BIDU", "DASH", "AMZN", "BWXT", "XE", "OKLO", "LUNR", "PACB", "IAM", "PONY", "KDK", "SYM", "CRWV", "TOST", "TEM", "CRSP", "GH", "BEAM", "CMPS", "KYMR", "NRIX", "ALMR", "NTLA", "SCTX", "FRNM", "VCYT", "NTRA", "TSM", "AMD", "TER", "TWST", "CDNA", "ADPT", "BLSH", "CBRS", "ACHR", "NET", "SNOW", "LLY", "XYZ", "RBLX", "SPCX", "RKLB", "SOLQ.U"],
         "evidence": [
+        {
+          "date": "2026-12-01",
+          "source": "ARK Latest Trade File",
+          "type": "official file",
+          "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+          "fact": "The December 1 file added 17 rows: ARKF bought HOOD and GOOG while trimming NVDA, CRWD, KSPI and PLTR; ARKG/ARKK continued BEAM, ARCT, CRSP and TWST; ARKW bought SPCX while selling TSLA, CRWD, NET and PLTR. The file shows selective reallocation across financial rails, scaled platforms, genomics and space rather than a clean broad risk-on shift."
+        },
+        {
+          "date": "2026-10-27",
+          "source": "Robinhood Reports Third Quarter 2026 Results",
+          "type": "official company release",
+          "url": "https://investors.robinhood.com/news-releases/news-release-details/robinhood-reports-third-quarter-2026-results",
+          "fact": "Robinhood's Q3 2026 results provide operating context for the HOOD add: record $1.42 billion revenue, $15.7 billion net deposits, 5.2 million Gold subscribers and $396 billion platform assets, alongside a 14% year-over-year decline in net income. The results do not establish ARK motive, valuation or causality."
+        },
+        {
+          "date": "2026-10-28",
+          "source": "Alphabet Announces Third Quarter 2026 Results",
+          "type": "official company release",
+          "url": "https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Third-Quarter-2026-Results-2026-FCcqxfIfmh/default.aspx",
+          "fact": "Alphabet's Q3 2026 results provide operating context for the GOOG add: revenue reached $127.6 billion, up 25% year over year, and operating cash flow was $42.3 billion, while AI infrastructure and TPU-related costs increased. This is platform operating evidence, not proof of ARK motive or broad risk appetite."
+        },
         {
           "date": "2026-11-27",
           "source": "ARK Latest Trade File",
