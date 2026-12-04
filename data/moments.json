@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-03",
   "product": "KAIROS",
   "tagline": "The moment before consensus.",
   "watchUniverse": [
@@ -68,6 +68,22 @@
     }
   ],
   "capitalActions": [
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKF","ticker":"CRCL","action":"Buy","sizeValue":"31064 shares","weightChange":"0.1774% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF buy of Circle Internet Group, Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKF","ticker":"COIN","action":"Buy","sizeValue":"14612 shares","weightChange":"0.1765% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF buy of Coinbase Global, Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKF","ticker":"ARKB","action":"Buy","sizeValue":"82182 shares","weightChange":"0.1775% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF buy of ARK 21Shares Bitcoin ETF on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKF","ticker":"CRWD","action":"Sell","sizeValue":"5192 shares","weightChange":"0.1761% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of CrowdStrike Holdings, Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKF","ticker":"NET","action":"Sell","sizeValue":"3754 shares","weightChange":"0.1754% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of Cloudflare, Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKF","ticker":"PLTR","action":"Sell","sizeValue":"7785 shares","weightChange":"0.1767% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of Palantir Technologies Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKG","ticker":"ARCT","action":"Buy","sizeValue":"18269 shares","weightChange":"0.0097% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKG buy of Arcturus Therapeutics Holdings Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKK","ticker":"CRCL","action":"Buy","sizeValue":"254688 shares","weightChange":"0.1975% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of Circle Internet Group, Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKK","ticker":"COIN","action":"Buy","sizeValue":"119804 shares","weightChange":"0.1965% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of Coinbase Global, Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKK","ticker":"ILMN","action":"Sell","sizeValue":"183 shares","weightChange":"0.0007% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of Illumina, Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKK","ticker":"NET","action":"Sell","sizeValue":"46159 shares","weightChange":"0.2929% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of Cloudflare, Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKK","ticker":"PLTR","action":"Sell","sizeValue":"31918 shares","weightChange":"0.0984% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of Palantir Technologies Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKW","ticker":"ARKB","action":"Buy","sizeValue":"529955 shares","weightChange":"0.6008% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKW buy of ARK 21Shares Bitcoin ETF on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKW","ticker":"CRWD","action":"Sell","sizeValue":"11163 shares","weightChange":"0.1987% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKW sale of CrowdStrike Holdings, Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKW","ticker":"NET","action":"Sell","sizeValue":"8070 shares","weightChange":"0.1979% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKW sale of Cloudflare, Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-03","manager":"ARK","vehicle":"ARKW","ticker":"RBRK","action":"Sell","sizeValue":"25577 shares","weightChange":"0.1998% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKW sale of Rubrik, Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-01","manager":"ARK","vehicle":"ARKF","ticker":"HOOD","action":"Buy","sizeValue":"82708 shares","weightChange":"0.7916% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF buy of Robinhood Markets, Inc. on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-01","manager":"ARK","vehicle":"ARKF","ticker":"GOOG","action":"Buy","sizeValue":"27177 shares","weightChange":"1.0312% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF buy of Alphabet Inc. on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-01","manager":"ARK","vehicle":"ARKF","ticker":"NVDA","action":"Sell","sizeValue":"2500 shares","weightChange":"0.0504% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of NVIDIA Corporation on 2026-12-01. Notifications are unreconciled and do not cover all fund activity."},
@@ -12787,8 +12803,22 @@
       "review": "6M",
       "oracleView": "Stablecoinは投機商品ではなく、国境を越えるドル決済・企業財務・新興国金融の基盤として再評価され始めている。",
       "valueChain": ["Issuer/exchange: CRCL, COIN, HOOD", "Payment and merchant rails: SQ, PYPL, V, MA", "Treasury/custody infrastructure: banks, custodians, tokenization platforms", "Risk side: compliance, reserves, regulation"],
-      "watchlist": ["BLSH", "CRCL", "COIN", "HOOD", "SQ", "PYPL", "V", "MA", "MSTR", "CME"],
+      "watchlist": ["BLSH", "CRCL", "COIN", "ARKB", "HOOD", "SQ", "PYPL", "V", "MA", "MSTR", "CME"],
       "evidence": [
+        {
+          "date": "2026-12-03",
+          "source": "ARK Latest Trade File",
+          "type": "official file",
+          "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+          "fact": "December 3 notifications show ARKF and ARKK buying Circle and Coinbase, while ARKF and ARKW bought ARKB; the same file shows CRWD/NET/PLTR reductions across ARKF, ARKK and ARKW. This is a concentrated issuer/exchange/bitcoin-wrapper basket, but the unreconciled file does not establish stablecoin usage, valuation, net flow or ARK motive."
+        },
+        {
+          "date": "2026-10-29",
+          "source": "Coinbase Q3 2026 Earnings",
+          "type": "official company release",
+          "url": "https://investor.coinbase.com/news/news-details/2026/Coinbase-Q3-2026-Earnings-Show-All-time-high-Coinbase-One-Subscribers-and-Prediction-Markets-Surpassing-200-Million-in-Annualized-Revenue/",
+          "fact": "Coinbase reported Q3 2026 average USDC held in Coinbase products of $22 billion, stablecoin revenue of $307 million and crypto trading-volume market share of 10.7%. The receipt supports operating scale in the issuer/exchange rail, while rate sensitivity, valuation and ARK motive remain unresolved."
+        },
         {
           "date": "2026-11-16",
           "source": "ARK Latest Trade File",
@@ -13199,9 +13229,16 @@
       "category": "fund-flow",
       "score": 83,
       "review": "1M",
-  "oracleView": "12月1日の確認済み通知では、ARKFがHOOD・GOOGを買う一方でNVDA・CRWD・KSPI・PLTRを売り、ARKG・ARKKがBEAM・ARCT・CRSP・TWSTを続けて買い、ARKWがSPCXを買いながらTSLA・CRWD・NET・PLTRを売っている。金融レール、AIプラットフォーム、ゲノミクス、宇宙への選択的な再配分は見えるが、広範なリスクオン、取引動機、評価、商業転換は断定できない。",
+  "oracleView": "12月3日の確認済み通知では、ARKF・ARKKがCRCLとCOINを買い、ARKF・ARKWがARKBを買う一方、CRWD・NET・PLTRを複数ファンドで売っている。金融レールとビットコインETFへの集中を含む選択的な再配分は見えるが、広範なリスクオン、取引動機、評価、商業転換は断定できない。",
   "watchlist": ["ABNB", "PLTR", "HOOD", "CRCL", "COIN", "FUTU", "TSLA", "WGS", "KTOS", "NVDA", "GOOG", "GOOGL", "META", "AVGO", "BABA", "BIDU", "DASH", "AMZN", "BWXT", "XE", "OKLO", "LUNR", "PACB", "IAM", "PONY", "KDK", "SYM", "CRWV", "TOST", "TEM", "CRSP", "GH", "BEAM", "CMPS", "KYMR", "NRIX", "ALMR", "NTLA", "SCTX", "FRNM", "VCYT", "NTRA", "TSM", "AMD", "TER", "TWST", "CDNA", "ADPT", "BLSH", "CBRS", "ACHR", "NET", "SNOW", "LLY", "XYZ", "RBLX", "SPCX", "RKLB", "SOLQ.U"],
         "evidence": [
+        {
+          "date": "2026-12-03",
+          "source": "ARK Latest Trade File",
+          "type": "official file",
+          "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+          "fact": "The December 3 file added 16 rows: ARKF and ARKK bought CRCL and COIN, ARKF and ARKW bought ARKB, ARKG bought ARCT, while ARKF/ARKK/ARKW sold CRWD, NET and PLTR and ARKW sold RBRK. The basket concentrates visible capital in crypto-market infrastructure while funding it with software/platform reductions, but it is selective reallocation rather than proof of broad risk-on behavior or ARK motive."
+        },
         {
           "date": "2026-12-01",
           "source": "ARK Latest Trade File",
