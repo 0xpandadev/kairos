@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "product": "KAIROS",
   "tagline": "The moment before consensus.",
   "watchUniverse": [
@@ -68,6 +68,11 @@
     }
   ],
   "capitalActions": [
+    {"date":"2026-12-04","manager":"ARK","vehicle":"ARKG","ticker":"BEAM","action":"Buy","sizeValue":"6273 shares","weightChange":"0.0098% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKG buy of Beam Therapeutics Inc. on 2026-12-04. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-04","manager":"ARK","vehicle":"ARKK","ticker":"AMZN","action":"Sell","sizeValue":"15382 shares","weightChange":"0.0673% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of Amazon.com Inc. on 2026-12-04. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-04","manager":"ARK","vehicle":"ARKK","ticker":"NET","action":"Sell","sizeValue":"10177 shares","weightChange":"0.0669% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of Cloudflare, Inc. on 2026-12-04. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-04","manager":"ARK","vehicle":"ARKK","ticker":"PLTR","action":"Sell","sizeValue":"5900 shares","weightChange":"0.0181% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of Palantir Technologies Inc. on 2026-12-04. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-04","manager":"ARK","vehicle":"ARKK","ticker":"SHOP","action":"Sell","sizeValue":"27642 shares","weightChange":"0.0673% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of Shopify Inc. on 2026-12-04. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-03","manager":"ARK","vehicle":"ARKF","ticker":"CRCL","action":"Buy","sizeValue":"31064 shares","weightChange":"0.1774% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF buy of Circle Internet Group, Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-03","manager":"ARK","vehicle":"ARKF","ticker":"COIN","action":"Buy","sizeValue":"14612 shares","weightChange":"0.1765% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF buy of Coinbase Global, Inc on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-03","manager":"ARK","vehicle":"ARKF","ticker":"ARKB","action":"Buy","sizeValue":"82182 shares","weightChange":"0.1775% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF buy of ARK 21Shares Bitcoin ETF on 2026-12-03. Notifications are unreconciled and do not cover all fund activity."},
@@ -13229,9 +13234,23 @@
       "category": "fund-flow",
       "score": 83,
       "review": "1M",
-  "oracleView": "12月3日の確認済み通知では、ARKF・ARKKがCRCLとCOINを買い、ARKF・ARKWがARKBを買う一方、CRWD・NET・PLTRを複数ファンドで売っている。金融レールとビットコインETFへの集中を含む選択的な再配分は見えるが、広範なリスクオン、取引動機、評価、商業転換は断定できない。",
+  "oracleView": "12月4日の確認済み通知では、ARKGがBEAMを買う一方、ARKKがAMZN・NET・PLTR・SHOPを売っている。精密医療への小口追加を大型プラットフォーム・ソフトウェアの売却で賄う選択的な再配分は見えるが、広範なリスクオン、取引動機、評価、臨床成功や商業転換は断定できない。",
   "watchlist": ["ABNB", "PLTR", "HOOD", "CRCL", "COIN", "FUTU", "TSLA", "WGS", "KTOS", "NVDA", "GOOG", "GOOGL", "META", "AVGO", "BABA", "BIDU", "DASH", "AMZN", "BWXT", "XE", "OKLO", "LUNR", "PACB", "IAM", "PONY", "KDK", "SYM", "CRWV", "TOST", "TEM", "CRSP", "GH", "BEAM", "CMPS", "KYMR", "NRIX", "ALMR", "NTLA", "SCTX", "FRNM", "VCYT", "NTRA", "TSM", "AMD", "TER", "TWST", "CDNA", "ADPT", "BLSH", "CBRS", "ACHR", "NET", "SNOW", "LLY", "XYZ", "RBLX", "SPCX", "RKLB", "SOLQ.U"],
         "evidence": [
+        {
+          "date": "2026-12-04",
+          "source": "ARK Latest Trade File",
+          "type": "official file",
+          "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+          "fact": "The December 4 file added five rows: ARKG bought BEAM, while ARKK sold AMZN, NET, PLTR and SHOP. The visible tape extends the selective precision-medicine adds while funding them through large-platform and software reductions; it is not proof of broad risk-on behavior, ARK motive or net flow."
+        },
+        {
+          "date": "2026-11-03",
+          "source": "Beam Therapeutics Reports Third Quarter 2026 Financial Results and Highlights Clinical Progress Across Base Editing Portfolio",
+          "type": "official company release",
+          "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-third-quarter-2026-financial-results",
+          "fact": "Beam reported Q3 2026 R&D expense of $110.1 million and a net loss of $134.4 million, while describing ongoing BEAM-301 and BEAM-302 clinical progress. The release provides operating and clinical context for the BEAM add, but does not establish clinical success, approval, commercial conversion, valuation or ARK motive."
+        },
         {
           "date": "2026-12-03",
           "source": "ARK Latest Trade File",
