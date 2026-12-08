@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-07",
   "product": "KAIROS",
   "tagline": "The moment before consensus.",
   "watchUniverse": [
@@ -68,6 +68,20 @@
     }
   ],
   "capitalActions": [
+    {"date":"2026-12-07","manager":"ARK","vehicle":"ARKF","ticker":"CRWD","action":"Sell","sizeValue":"2869 shares","weightChange":"0.1007% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of CrowdStrike Holdings, Inc. on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-07","manager":"ARK","vehicle":"ARKF","ticker":"NET","action":"Sell","sizeValue":"1939 shares","weightChange":"0.1006% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of Cloudflare, Inc. on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-07","manager":"ARK","vehicle":"ARKF","ticker":"RBLX","action":"Sell","sizeValue":"11110 shares","weightChange":"0.1011% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of Roblox Corporation on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-07","manager":"ARK","vehicle":"ARKF","ticker":"PLTR","action":"Sell","sizeValue":"11969 shares","weightChange":"0.3032% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of Palantir Technologies Inc. on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-07","manager":"ARK","vehicle":"ARKK","ticker":"AMD","action":"Buy","sizeValue":"18358 shares","weightChange":"0.1403% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of Advanced Micro Devices, Inc. on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-07","manager":"ARK","vehicle":"ARKK","ticker":"CRSP","action":"Buy","sizeValue":"7244 shares","weightChange":"0.0059% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of CRISPR Therapeutics AG on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-07","manager":"ARK","vehicle":"ARKK","ticker":"BEAM","action":"Buy","sizeValue":"4374 shares","weightChange":"0.0021% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of Beam Therapeutics Inc. on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-07","manager":"ARK","vehicle":"ARKK","ticker":"RXRX","action":"Buy","sizeValue":"341528 shares","weightChange":"0.0187% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of Recursion Pharmaceuticals, Inc. on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-07","manager":"ARK","vehicle":"ARKK","ticker":"CBRS","action":"Buy","sizeValue":"37261 shares","weightChange":"0.0654% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of Cerebras Systems Inc. on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-07","manager":"ARK","vehicle":"ARKK","ticker":"CRWV","action":"Buy","sizeValue":"79427 shares","weightChange":"0.0647% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of CoreWeave, Inc. on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-07","manager":"ARK","vehicle":"ARKK","ticker":"SPCX","action":"Buy","sizeValue":"61024 shares","weightChange":"0.1406% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of Space Exploration Technologies Corp. on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-07","manager":"ARK","vehicle":"ARKK","ticker":"META","action":"Sell","sizeValue":"12771 shares","weightChange":"0.1491% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of Meta Platforms, Inc. on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-07","manager":"ARK","vehicle":"ARKK","ticker":"ARKY","action":"Sell","sizeValue":"525000 shares","weightChange":"0.1688% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of ARK Active Autocallable Income ETF on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-07","manager":"ARK","vehicle":"ARKK","ticker":"SHOP","action":"Sell","sizeValue":"93879 shares","weightChange":"0.2487% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of Shopify Inc. on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-04","manager":"ARK","vehicle":"ARKG","ticker":"BEAM","action":"Buy","sizeValue":"6273 shares","weightChange":"0.0098% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKG buy of Beam Therapeutics Inc. on 2026-12-04. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-04","manager":"ARK","vehicle":"ARKK","ticker":"AMZN","action":"Sell","sizeValue":"15382 shares","weightChange":"0.0673% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of Amazon.com Inc. on 2026-12-04. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-04","manager":"ARK","vehicle":"ARKK","ticker":"NET","action":"Sell","sizeValue":"10177 shares","weightChange":"0.0669% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of Cloudflare, Inc. on 2026-12-04. Notifications are unreconciled and do not cover all fund activity."},
@@ -12359,6 +12373,13 @@
         "watchlist": ["NVDA", "AVGO", "TSM", "ASML", "TER", "CBRS", "CRWV", "XE", "OKLO", "VRT", "ETN", "GEV", "CEG", "VST", "BE", "SMR", "CORZ", "IREN", "APLD", "KKR", "APO", "BX"],
         "evidence": [
         {
+          "date": "2026-12-07",
+          "source": "ARK Latest Trade File",
+          "type": "official file",
+          "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+          "fact": "December 7 notifications added 14 rows: ARKK bought AMD, CBRS, CRWV and SPCX alongside CRSP, BEAM and RXRX, while ARKF sold CRWD, NET, RBLX and PLTR and ARKK sold META, SHOP and ARKY. The visible tape adds compute, inference infrastructure, space and genomics exposure while funding it with platform/software reductions; it is selective reallocation, not proof of broad risk-on behavior, motive or net flow."
+        },
+        {
           "date": "2026-12-01",
           "source": "ARK Latest Trade File",
           "type": "official file",
@@ -13234,9 +13255,16 @@
       "category": "fund-flow",
       "score": 83,
       "review": "1M",
-  "oracleView": "12月4日の確認済み通知では、ARKGがBEAMを買う一方、ARKKがAMZN・NET・PLTR・SHOPを売っている。精密医療への小口追加を大型プラットフォーム・ソフトウェアの売却で賄う選択的な再配分は見えるが、広範なリスクオン、取引動機、評価、臨床成功や商業転換は断定できない。",
+  "oracleView": "12月7日の確認済み通知では、ARKKがAMD・CBRS・CRWV・SPCXと精密医療銘柄を買う一方、ARKF/ARKKがCRWD・NET・RBLX・PLTR・META・SHOPなどを売っている。計算資源・推論インフラ・宇宙・ゲノムへの選別的な再配分は見えるが、広範なリスクオン、取引動機、評価、臨床成功や商業転換は断定できない。",
   "watchlist": ["ABNB", "PLTR", "HOOD", "CRCL", "COIN", "FUTU", "TSLA", "WGS", "KTOS", "NVDA", "GOOG", "GOOGL", "META", "AVGO", "BABA", "BIDU", "DASH", "AMZN", "BWXT", "XE", "OKLO", "LUNR", "PACB", "IAM", "PONY", "KDK", "SYM", "CRWV", "TOST", "TEM", "CRSP", "GH", "BEAM", "CMPS", "KYMR", "NRIX", "ALMR", "NTLA", "SCTX", "FRNM", "VCYT", "NTRA", "TSM", "AMD", "TER", "TWST", "CDNA", "ADPT", "BLSH", "CBRS", "ACHR", "NET", "SNOW", "LLY", "XYZ", "RBLX", "SPCX", "RKLB", "SOLQ.U"],
         "evidence": [
+        {
+          "date": "2026-12-07",
+          "source": "ARK Latest Trade File",
+          "type": "official file",
+          "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+          "fact": "The December 7 file added 14 rows: ARKK bought AMD, CBRS, CRWV and SPCX alongside CRSP, BEAM and RXRX, while ARKF sold CRWD, NET, RBLX and PLTR and ARKK sold META, SHOP and ARKY. The basket extends visible capital toward compute/inference infrastructure, space and genomics while funding it with software/platform reductions; it is selective reallocation rather than proof of broad risk-on behavior, motive or net flow."
+        },
         {
           "date": "2026-12-04",
           "source": "ARK Latest Trade File",
