@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-09",
   "product": "KAIROS",
   "tagline": "The moment before consensus.",
   "watchUniverse": [
@@ -68,6 +68,20 @@
     }
   ],
   "capitalActions": [
+    {"date":"2026-12-09","manager":"ARK","vehicle":"ARKF","ticker":"AMD","action":"Sell","sizeValue":"785 shares","weightChange":"0.05% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of Advanced Micro Devices, Inc. on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-09","manager":"ARK","vehicle":"ARKF","ticker":"NVDA","action":"Sell","sizeValue":"15338 shares","weightChange":"0.2985% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of NVIDIA Corporation on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-09","manager":"ARK","vehicle":"ARKF","ticker":"PLTR","action":"Sell","sizeValue":"14316 shares","weightChange":"0.4003% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of Palantir Technologies Inc. on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-09","manager":"ARK","vehicle":"ARKG","ticker":"ARCT","action":"Buy","sizeValue":"172006 shares","weightChange":"0.092% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKG buy of Arcturus Therapeutics Holdings Inc on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-09","manager":"ARK","vehicle":"ARKG","ticker":"SDGR","action":"Sell","sizeValue":"61518 shares","weightChange":"0.0862% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKG sale of Schrodinger Inc on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-09","manager":"ARK","vehicle":"ARKK","ticker":"KTOS","action":"Buy","sizeValue":"32511 shares","weightChange":"0.0197% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of Kratos Defense & Security Solutions, Inc. on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-09","manager":"ARK","vehicle":"ARKK","ticker":"CRSP","action":"Buy","sizeValue":"3900 shares","weightChange":"0.0034% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of CRISPR Therapeutics AG on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-09","manager":"ARK","vehicle":"ARKK","ticker":"BEAM","action":"Buy","sizeValue":"1417 shares","weightChange":"0.0007% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of Beam Therapeutics Inc. on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-09","manager":"ARK","vehicle":"ARKK","ticker":"XE","action":"Buy","sizeValue":"206421 shares","weightChange":"0.0298% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of X-Energy Inc on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-09","manager":"ARK","vehicle":"ARKK","ticker":"SHOP","action":"Sell","sizeValue":"22748 shares","weightChange":"0.0667% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of Shopify Inc. on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-09","manager":"ARK","vehicle":"ARKX","ticker":"KTOS","action":"Buy","sizeValue":"37140 shares","weightChange":"0.1969% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKX buy of Kratos Defense & Security Solutions, Inc. on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-09","manager":"ARK","vehicle":"ARKX","ticker":"AVAV","action":"Buy","sizeValue":"15672 shares","weightChange":"0.3574% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKX buy of AeroVironment, Inc. on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-09","manager":"ARK","vehicle":"ARKX","ticker":"HEI","action":"Sell","sizeValue":"170 shares","weightChange":"0.0102% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKX sale of HEICO Corporation on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-09","manager":"ARK","vehicle":"ARKX","ticker":"LHX","action":"Sell","sizeValue":"10942 shares","weightChange":"0.4789% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKX sale of L3Harris Technologies, Inc. on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-07","manager":"ARK","vehicle":"ARKF","ticker":"CRWD","action":"Sell","sizeValue":"2869 shares","weightChange":"0.1007% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of CrowdStrike Holdings, Inc. on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-07","manager":"ARK","vehicle":"ARKF","ticker":"NET","action":"Sell","sizeValue":"1939 shares","weightChange":"0.1006% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of Cloudflare, Inc. on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-07","manager":"ARK","vehicle":"ARKF","ticker":"RBLX","action":"Sell","sizeValue":"11110 shares","weightChange":"0.1011% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of Roblox Corporation on 2026-12-07. Notifications are unreconciled and do not cover all fund activity."},
@@ -12373,6 +12387,13 @@
         "watchlist": ["NVDA", "AVGO", "TSM", "ASML", "TER", "CBRS", "CRWV", "XE", "OKLO", "VRT", "ETN", "GEV", "CEG", "VST", "BE", "SMR", "CORZ", "IREN", "APLD", "KKR", "APO", "BX"],
         "evidence": [
         {
+          "date": "2026-12-09",
+          "source": "ARK Latest Trade File",
+          "type": "official file",
+          "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+          "fact": "December 9 notifications added 14 rows: ARKK bought XE, KTOS, CRSP and BEAM; ARKX bought KTOS and AVAV; ARKG bought ARCT; while ARKF sold AMD, NVDA and PLTR, ARKG sold SDGR, ARKK sold SHOP, and ARKX sold HEI and LHX. The visible tape adds nuclear, defense/aerospace and genomics exposure while trimming selected compute, platform and defense names; it is selective reallocation, not proof of broad risk-on behavior, motive or net flow."
+        },
+        {
           "date": "2026-12-07",
           "source": "ARK Latest Trade File",
           "type": "official file",
@@ -13255,9 +13276,23 @@
       "category": "fund-flow",
       "score": 83,
       "review": "1M",
-  "oracleView": "12月7日の確認済み通知では、ARKKがAMD・CBRS・CRWV・SPCXと精密医療銘柄を買う一方、ARKF/ARKKがCRWD・NET・RBLX・PLTR・META・SHOPなどを売っている。計算資源・推論インフラ・宇宙・ゲノムへの選別的な再配分は見えるが、広範なリスクオン、取引動機、評価、臨床成功や商業転換は断定できない。",
+      "oracleView": "12月9日の確認済み通知では、ARKK/ARKXがKTOS、ARKKがXE、ARKXがAVAV、ARKG/ARKKが精密医療銘柄を買う一方、ARKFがAMD・NVDA・PLTR、ARKKがSHOP、ARKXがHEI・LHXを売っている。核・防衛航空宇宙・ゲノムへの選別的な再配分は見えるが、広範なリスクオン、取引動機、評価、臨床成功や商業転換は断定できない。",
   "watchlist": ["ABNB", "PLTR", "HOOD", "CRCL", "COIN", "FUTU", "TSLA", "WGS", "KTOS", "NVDA", "GOOG", "GOOGL", "META", "AVGO", "BABA", "BIDU", "DASH", "AMZN", "BWXT", "XE", "OKLO", "LUNR", "PACB", "IAM", "PONY", "KDK", "SYM", "CRWV", "TOST", "TEM", "CRSP", "GH", "BEAM", "CMPS", "KYMR", "NRIX", "ALMR", "NTLA", "SCTX", "FRNM", "VCYT", "NTRA", "TSM", "AMD", "TER", "TWST", "CDNA", "ADPT", "BLSH", "CBRS", "ACHR", "NET", "SNOW", "LLY", "XYZ", "RBLX", "SPCX", "RKLB", "SOLQ.U"],
         "evidence": [
+    {
+      "date": "2026-12-09",
+      "source": "ARK Latest Trade File",
+      "type": "official file",
+      "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+      "fact": "The December 9 file added 14 rows: ARKK bought XE, KTOS, CRSP and BEAM; ARKX bought KTOS and AVAV; ARKG bought ARCT; while ARKF sold AMD, NVDA and PLTR, ARKG sold SDGR, ARKK sold SHOP, and ARKX sold HEI and LHX. The basket shifts visible capital toward nuclear, defense/aerospace and genomics while trimming selected compute, platform and defense names; it is selective reallocation rather than proof of broad risk-on behavior, ARK motive or net flow."
+    },
+    {
+      "date": "2026-11-12",
+      "source": "X-energy Reports Third Quarter 2026 Results",
+      "type": "official company release",
+      "url": "https://investors.x-energy.com/news-releases/news-release-details/x-energy-reports-third-quarter-2026-results",
+      "fact": "X-energy reported Q3 2026 revenue and grant income of $66.3 million, received an NRC construction permit with Dow, selected Fluor for a second Xe-100 project, and said its pipeline included four announced projects totaling about 11.5 GW if contingent rights are fully exercised. The release provides operating context for the December 9 XE buy, while licensing, construction, customer exercise, unit economics and ARK motive remain unresolved."
+    },
         {
           "date": "2026-12-07",
           "source": "ARK Latest Trade File",
