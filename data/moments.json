@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-11",
   "product": "KAIROS",
   "tagline": "The moment before consensus.",
   "watchUniverse": [
@@ -68,6 +68,13 @@
     }
   ],
   "capitalActions": [
+    {"date":"2026-12-11","manager":"ARK","vehicle":"ARKG","ticker":"ARCT","action":"Buy","sizeValue":"63318 shares","weightChange":"0.0342% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKG buy of Arcturus Therapeutics Holdings Inc on 2026-12-11. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-11","manager":"ARK","vehicle":"ARKG","ticker":"SDGR","action":"Sell","sizeValue":"32517 shares","weightChange":"0.0455% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKG sale of Schrodinger Inc on 2026-12-11. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-11","manager":"ARK","vehicle":"ARKK","ticker":"KTOS","action":"Buy","sizeValue":"16070 shares","weightChange":"0.0099% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of Kratos Defense & Security Solutions, Inc. on 2026-12-11. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-11","manager":"ARK","vehicle":"ARKK","ticker":"XE","action":"Buy","sizeValue":"280180 shares","weightChange":"0.0406% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK buy of X-Energy Inc on 2026-12-11. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-11","manager":"ARK","vehicle":"ARKK","ticker":"SHOP","action":"Sell","sizeValue":"18098 shares","weightChange":"0.0529% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKK sale of Shopify Inc. on 2026-12-11. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-11","manager":"ARK","vehicle":"ARKX","ticker":"KTOS","action":"Buy","sizeValue":"12984 shares","weightChange":"0.0697% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKX buy of Kratos Defense & Security Solutions, Inc. on 2026-12-11. Notifications are unreconciled and do not cover all fund activity."},
+    {"date":"2026-12-11","manager":"ARK","vehicle":"ARKX","ticker":"LHX","action":"Sell","sizeValue":"2535 shares","weightChange":"0.1097% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKX sale of L3Harris Technologies, Inc. on 2026-12-11. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-09","manager":"ARK","vehicle":"ARKF","ticker":"AMD","action":"Sell","sizeValue":"785 shares","weightChange":"0.05% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of Advanced Micro Devices, Inc. on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-09","manager":"ARK","vehicle":"ARKF","ticker":"NVDA","action":"Sell","sizeValue":"15338 shares","weightChange":"0.2985% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of NVIDIA Corporation on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
     {"date":"2026-12-09","manager":"ARK","vehicle":"ARKF","ticker":"PLTR","action":"Sell","sizeValue":"14316 shares","weightChange":"0.4003% ETF","source":"ARK Latest Trade File","sourceType":"official file","url":"https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls","note":"Official notification lists ARKF sale of Palantir Technologies Inc. on 2026-12-09. Notifications are unreconciled and do not cover all fund activity."},
@@ -12386,6 +12393,13 @@
       "valueChain": ["Compute: NVDA, AMD, AVGO, TSM, ASML", "Data center buildout: EQIX, DLR, CORZ, IREN, APLD", "Power/cooling/grid: VRT, ETN, GEV, CEG, VST, BE, SMR", "Materials/industrial: CAT, NUE, FCX, MP", "Capital/structured finance: KKR, APO, BX"],
         "watchlist": ["NVDA", "AVGO", "TSM", "ASML", "TER", "CBRS", "CRWV", "XE", "OKLO", "VRT", "ETN", "GEV", "CEG", "VST", "BE", "SMR", "CORZ", "IREN", "APLD", "KKR", "APO", "BX"],
         "evidence": [
+      {
+        "date": "2026-12-11",
+        "source": "ARK Latest Trade File",
+        "type": "official file",
+        "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+        "fact": "December 11 notifications added seven rows: ARKK bought XE and KTOS, ARKX bought KTOS, and ARKG bought ARCT while ARKG sold SDGR and ARKK/ARKX sold SHOP and LHX. The visible tape keeps nuclear and infrastructure exposure active while trimming selected platform and defense names; it is selective reallocation, not proof of broad risk-on behavior, motive or net flow."
+      },
         {
           "date": "2026-12-09",
           "source": "ARK Latest Trade File",
@@ -13061,6 +13075,20 @@
       "watchlist": ["PLTR", "AVAV", "KTOS", "JOBY", "ACHR", "KDK", "LMT", "RTX", "NOC", "GD", "LHX", "TDY", "BWXT"],
       "evidence": [
       {
+        "date": "2026-12-11",
+        "source": "Kratos Reports Third Quarter 2026 Financial Results",
+        "type": "official company release",
+        "url": "https://www.kratosdefense.com/newsroom/kratos-reports-third-quarter-2026-financial-results",
+        "fact": "Kratos reported Q3 2026 revenue of $471.8 million, 35.7% year-over-year growth, $1.037 billion of bookings, a 2.2 book-to-bill ratio and $2.6 billion of backlog, while reporting a $4.9 million operating loss. The release supplies an operating anchor for the December 11 KTOS buys, but continuing-resolution timing, execution, margins and ARK motive remain unresolved."
+      },
+      {
+        "date": "2026-12-11",
+        "source": "ARK Latest Trade File",
+        "type": "official file",
+        "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+        "fact": "December 11 notifications show ARKK and ARKX buying KTOS, alongside ARKK buying XE and ARKG buying ARCT while ARKG sold SDGR and ARKK/ARKX sold SHOP and LHX. The cross-fund additions extend the visible defense and nuclear basket, but the unreconciled file does not establish motive, broad risk appetite or net flow."
+      },
+      {
         "date": "2026-11-19",
         "source": "ARK Latest Trade File",
         "type": "official file",
@@ -13279,6 +13307,20 @@
       "oracleView": "12月9日の確認済み通知では、ARKK/ARKXがKTOS、ARKKがXE、ARKXがAVAV、ARKG/ARKKが精密医療銘柄を買う一方、ARKFがAMD・NVDA・PLTR、ARKKがSHOP、ARKXがHEI・LHXを売っている。核・防衛航空宇宙・ゲノムへの選別的な再配分は見えるが、広範なリスクオン、取引動機、評価、臨床成功や商業転換は断定できない。",
   "watchlist": ["ABNB", "PLTR", "HOOD", "CRCL", "COIN", "FUTU", "TSLA", "WGS", "KTOS", "NVDA", "GOOG", "GOOGL", "META", "AVGO", "BABA", "BIDU", "DASH", "AMZN", "BWXT", "XE", "OKLO", "LUNR", "PACB", "IAM", "PONY", "KDK", "SYM", "CRWV", "TOST", "TEM", "CRSP", "GH", "BEAM", "CMPS", "KYMR", "NRIX", "ALMR", "NTLA", "SCTX", "FRNM", "VCYT", "NTRA", "TSM", "AMD", "TER", "TWST", "CDNA", "ADPT", "BLSH", "CBRS", "ACHR", "NET", "SNOW", "LLY", "XYZ", "RBLX", "SPCX", "RKLB", "SOLQ.U"],
         "evidence": [
+    {
+      "date": "2026-12-11",
+      "source": "Arcturus Therapeutics Announces Third Quarter 2026 Financial Results and Pipeline Progress",
+      "type": "official company release",
+      "url": "https://ir.arcturusrx.com/node/13841/pdf",
+      "fact": "Arcturus reported Q3 2026 revenue of $18.3 million and said ARCT-032 Phase 2 enrollment was expected to complete by year-end 2026, while ARCT-2601 Phase 2 dosing was planned for Q1 2027. The release gives the December 11 ARCT buy a current pipeline anchor, but clinical success, approval, commercialization, valuation and ARK motive remain unproven."
+    },
+    {
+      "date": "2026-12-11",
+      "source": "ARK Latest Trade File",
+      "type": "official file",
+      "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+      "fact": "December 11 notifications added seven rows: ARKK and ARKX bought KTOS, ARKK bought XE, and ARKG bought ARCT while ARKG sold SDGR and ARKK/ARKX sold SHOP and LHX. The selective nuclear, defense/aerospace and genomics adds continue alongside platform and defense trims; this does not prove broad risk-on behavior or ARK motive."
+    },
     {
       "date": "2026-12-09",
       "source": "ARK Latest Trade File",
