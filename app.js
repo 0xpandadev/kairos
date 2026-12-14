@@ -931,7 +931,7 @@ const state = {
   filter: "all",
   language: localStorage.getItem("kairosLanguage") || "ja",
   moments: kairosMoments,
-  selectedBrief: "2026-W49"
+  selectedBrief: "2026-W51"
 };
 
 const translations = {
@@ -1482,6 +1482,28 @@ weeklyBriefs[0] = {
   futureReceipt:
     "1M: ARK rotation persistence. 3M: agent-led traffic and service-margin evidence. 6M: defense autonomy contracts and rerating."
 };
+
+weeklyBriefs.unshift({
+  id: "2026-W51",
+  title: "KAIROS Weekly 2026-W51",
+  dateRange: "2026-12-07 to 2026-12-13",
+  status: "frozen 2026-12-14",
+  thesis:
+    "W51 was selective deployment allocation rather than broad AI risk-on: ARK added defense autonomy, power, space and inference surfaces while using liquid software and semiconductor exposures as visible funding sources.",
+  moments: ["ARK Risk-on Rebuild", "Defense Autonomy", "Compute to Power Bottleneck"],
+  capitalFlow:
+    "KTOS repeated across ARKK and ARKX, XE repeated in ARKK, and ARK added AVAV, SPCX, CBRS and CRWV. SHOP, PLTR, AMD, NVDA, CRWD, NET, LHX, HEI and SDGR were visible sell-side rows.",
+  mapRead:
+    "The tape points toward control points where intelligent systems meet deployment constraints: autonomous fleets, power, orbit, inference capacity and biological data workflows.",
+  watchNext: [
+    "KTOS, XE, AVAV and SPCX contract, production and deployment receipts",
+    "CBRS and CRWV capacity, customers and cash conversion",
+    "CRSP, BEAM, ARCT and RXRX clinical or platform progress",
+    "whether SHOP, PLTR and semiconductor trims remain funding-side activity"
+  ],
+  futureReceipt:
+    "1M: persistence of the same-fund adds. 3M: contracts, utilization, clinical/platform progress and cash conversion. 6M: repeatability beyond a temporary rebalance."
+});
 
 weeklyBriefs.unshift({
   id: "2026-W49",
