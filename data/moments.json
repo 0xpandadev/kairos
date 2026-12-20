@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "product": "KAIROS",
   "tagline": "The moment before consensus.",
   "watchUniverse": [
@@ -98,6 +98,32 @@
     }
   ],
   "capitalActions": [
+    {
+      "date": "2026-12-18",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "PLTR",
+      "action": "Sell",
+      "sizeValue": "1000 shares",
+      "weightChange": "not independently confirmed",
+      "source": "ARK ETF Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arketftracker.com/",
+      "note": "Secondary tracker reports an ARKK sale of 1,000 Palantir shares on 2026-12-18, citing ARK Invest trade notices. Direct access to the official workbook was unavailable during this run; the row remains a provisional capital signal."
+    },
+    {
+      "date": "2026-12-18",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "ACHR",
+      "action": "Buy",
+      "sizeValue": "1062650 shares",
+      "weightChange": "not independently confirmed",
+      "source": "ARK ETF Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arketftracker.com/",
+      "note": "Secondary tracker reports an ARKK buy of 1,062,650 Archer Aviation shares on 2026-12-18, citing ARK Invest trade notices. Direct access to the official workbook was unavailable during this run; the row remains a provisional capital signal."
+    },
     {
       "date": "2026-12-17",
       "manager": "ARK",
@@ -7989,7 +8015,7 @@
       "category": "fund-flow",
       "score": 83,
       "review": "1M",
-      "oracleView": "12月17日の確認済み通知では、ARKKがACHRを追加し、前日のARKK/ARKGはABSIを買う一方、NVDA・SHOP・META・AMZN・PLTR・CDNAを売っている。AI創薬と自律航空への選別的な再配分は見えるが、広範なリスクオン、取引動機、評価、臨床成功や商業転換は断定できない。",
+      "oracleView": "12月18日の通知を参照した二次トラッカーでは、ARKKがACHRを1,062,650株買い、PLTRを1,000株売っている。12月16-18日のテープは自律航空・AI創薬を残しつつ大型AI/ソフトウェアを小幅に調整する選別的再配分に見えるが、今回の2行は公式.xls本体を直接取得できなかったため暫定扱いであり、広範なリスクオン、取引動機、評価、商業転換は断定できない。",
       "watchlist": [
         "ABNB",
         "PLTR",
@@ -8053,6 +8079,20 @@
         "SOLQ.U"
       ],
       "evidence": [
+        {
+          "date": "2026-12-18",
+          "source": "ARK ETF Tracker",
+          "type": "secondary tracker",
+          "url": "https://arketftracker.com/",
+          "fact": "The tracker reports two December 18 rows citing ARK Invest trade notices: ARKK bought 1,062,650 ACHR shares and sold 1,000 PLTR shares. The direct official workbook was inaccessible in this run, so both rows remain provisional and do not establish ARK motive, dollar net flow or broad risk appetite."
+        },
+        {
+          "date": "2026-12-18",
+          "source": "ARK Trade Notifications",
+          "type": "official process",
+          "url": "https://www.ark-funds.com/ark-trade-notifications",
+          "fact": "ARK's official trade-notifications page remains the primary process anchor, but the linked workbook could not be fetched in this run. The December 18 row details are therefore retained with a secondary-tracker label pending direct workbook reconciliation."
+        },
         {
           "date": "2026-12-17",
           "source": "ARK Latest Trade File",
