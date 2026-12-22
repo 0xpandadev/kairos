@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-21",
   "product": "KAIROS",
   "tagline": "The moment before consensus.",
   "watchUniverse": [
@@ -98,6 +98,71 @@
     }
   ],
   "capitalActions": [
+    {
+      "date": "2026-12-21",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "ACHR",
+      "action": "Buy",
+      "sizeValue": "570260 shares",
+      "weightChange": "0.0291% ETF",
+      "source": "Cathie's Ark Combined Trades",
+      "sourceType": "secondary tracker",
+      "url": "https://cathiesark.com/ark-funds-combined/trades",
+      "note": "Secondary tracker reports ARKK buy of 570260 shares of Archer Aviation Inc. on 2026-12-21. Direct official workbook reconciliation was unavailable in this run; the row is provisional and does not establish ARK motive, dollar net flow or broad risk appetite."
+    },
+    {
+      "date": "2026-12-21",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "AMZN",
+      "action": "Sell",
+      "sizeValue": "8846 shares",
+      "weightChange": "0.0408% ETF",
+      "source": "Cathie's Ark Combined Trades",
+      "sourceType": "secondary tracker",
+      "url": "https://cathiesark.com/ark-funds-combined/trades",
+      "note": "Secondary tracker reports ARKK sell of 8846 shares of Amazon.com, Inc. on 2026-12-21. Direct official workbook reconciliation was unavailable in this run; the row is provisional and does not establish ARK motive, dollar net flow or broad risk appetite."
+    },
+    {
+      "date": "2026-12-21",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "PLTR",
+      "action": "Sell",
+      "sizeValue": "11451 shares",
+      "weightChange": "0.0407% ETF",
+      "source": "Cathie's Ark Combined Trades",
+      "sourceType": "secondary tracker",
+      "url": "https://cathiesark.com/ark-funds-combined/trades",
+      "note": "Secondary tracker reports ARKK sell of 11451 shares of Palantir Technologies Inc. on 2026-12-21. Direct official workbook reconciliation was unavailable in this run; the row is provisional and does not establish ARK motive, dollar net flow or broad risk appetite."
+    },
+    {
+      "date": "2026-12-21",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "META",
+      "action": "Sell",
+      "sizeValue": "3270 shares",
+      "weightChange": "0.0405% ETF",
+      "source": "Cathie's Ark Combined Trades",
+      "sourceType": "secondary tracker",
+      "url": "https://cathiesark.com/ark-funds-combined/trades",
+      "note": "Secondary tracker reports ARKK sell of 3270 shares of Meta Platforms, Inc. on 2026-12-21. Direct official workbook reconciliation was unavailable in this run; the row is provisional and does not establish ARK motive, dollar net flow or broad risk appetite."
+    },
+    {
+      "date": "2026-12-21",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "NVDA",
+      "action": "Sell",
+      "sizeValue": "10500 shares",
+      "weightChange": "0.0254% ETF",
+      "source": "Cathie's Ark Combined Trades",
+      "sourceType": "secondary tracker",
+      "url": "https://cathiesark.com/ark-funds-combined/trades",
+      "note": "Secondary tracker reports ARKK sell of 10500 shares of NVIDIA Corporation on 2026-12-21. Direct official workbook reconciliation was unavailable in this run; the row is provisional and does not establish ARK motive, dollar net flow or broad risk appetite."
+    },
     {
       "date": "2026-12-18",
       "manager": "ARK",
@@ -8015,7 +8080,7 @@
       "category": "fund-flow",
       "score": 83,
       "review": "1M",
-      "oracleView": "12月18日の通知を参照した二次トラッカーでは、ARKKがACHRを1,062,650株買い、PLTRを1,000株売っている。12月16-18日のテープは自律航空・AI創薬を残しつつ大型AI/ソフトウェアを小幅に調整する選別的再配分に見えるが、今回の2行は公式.xls本体を直接取得できなかったため暫定扱いであり、広範なリスクオン、取引動機、評価、商業転換は断定できない。",
+      "oracleView": "12月21日の二次トラッカーでは、ARKKがACHRを57万0260株買う一方、AMZN・PLTR・META・NVDAを売った。12月17-21日はACHRを3営業日連続で積み増し、流動性の高い大型AI/ソフトウェアを小幅に削る選別的再配分に見えるが、今回の5行は公式.xls本体を直接取得できなかったため暫定扱いであり、広範なリスクオン、取引動機、評価、商業転換は断定できない。",
       "watchlist": [
         "ABNB",
         "PLTR",
@@ -8079,6 +8144,20 @@
         "SOLQ.U"
       ],
       "evidence": [
+        {
+          "date": "2026-12-21",
+          "source": "ARK Trade Notifications",
+          "type": "official process",
+          "url": "https://www.ark-funds.com/ark-trade-notifications",
+          "fact": "ARK says trade files are posted only after full execution at the end of a trading day, may be posted later, are not comprehensive daily lists, and represent an unofficial, unreconciled account. Those caveats apply to the December 21 secondary-tracker rows pending direct workbook reconciliation."
+        },
+        {
+          "date": "2026-12-21",
+          "source": "Cathie's Ark Combined ARK ETF Trades",
+          "type": "secondary tracker",
+          "url": "https://cathiesark.com/ark-funds-combined/trades",
+          "fact": "The tracker reports five ARKK rows for December 21: a 570,260-share ACHR buy and sales of 8,846 AMZN, 11,451 PLTR, 3,270 META and 10,500 NVDA shares. The reported ETF percentages put the four sales at roughly 0.1474% of ARKK versus 0.0291% for the ACHR buy; because the official workbook was not directly reconciled, this is a provisional selective-rotation signal rather than proof of motive or net portfolio flow."
+        },
         {
           "date": "2026-12-18",
           "source": "ARK ETF Tracker",
