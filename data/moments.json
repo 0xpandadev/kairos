@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-23",
   "product": "KAIROS",
   "tagline": "The moment before consensus.",
   "watchUniverse": [
@@ -98,6 +98,84 @@
     }
   ],
   "capitalActions": [
+    {
+      "date": "2026-12-23",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "TSM",
+      "action": "Buy",
+      "sizeValue": "16557 shares",
+      "weightChange": "0.1014% ETF",
+      "source": "ARK Latest Trade File",
+      "sourceType": "official file",
+      "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+      "note": "Official notification lists ARKK buy of Taiwan Semiconductor Manufacturing Company Limited on 2026-12-23. Trade notifications are unofficial, unreconciled and not comprehensive."
+    },
+    {
+      "date": "2026-12-23",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "CRSP",
+      "action": "Buy",
+      "sizeValue": "38709 shares",
+      "weightChange": "0.0271% ETF",
+      "source": "ARK Latest Trade File",
+      "sourceType": "official file",
+      "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+      "note": "Official notification lists ARKK buy of CRISPR Therapeutics AG on 2026-12-23. Trade notifications are unofficial, unreconciled and not comprehensive."
+    },
+    {
+      "date": "2026-12-23",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "SHOP",
+      "action": "Sell",
+      "sizeValue": "48328 shares",
+      "weightChange": "0.1517% ETF",
+      "source": "ARK Latest Trade File",
+      "sourceType": "official file",
+      "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+      "note": "Official notification lists ARKK sale of Shopify Inc. on 2026-12-23. Trade notifications are unofficial, unreconciled and not comprehensive."
+    },
+    {
+      "date": "2026-12-23",
+      "manager": "ARK",
+      "vehicle": "ARKW",
+      "ticker": "TSM",
+      "action": "Buy",
+      "sizeValue": "9176 shares",
+      "weightChange": "0.2033% ETF",
+      "source": "ARK Latest Trade File",
+      "sourceType": "official file",
+      "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+      "note": "Official notification lists ARKW buy of Taiwan Semiconductor Manufacturing Company Limited on 2026-12-23. Trade notifications are unofficial, unreconciled and not comprehensive."
+    },
+    {
+      "date": "2026-12-23",
+      "manager": "ARK",
+      "vehicle": "ARKW",
+      "ticker": "SHOP",
+      "action": "Sell",
+      "sizeValue": "8927 shares",
+      "weightChange": "0.1014% ETF",
+      "source": "ARK Latest Trade File",
+      "sourceType": "official file",
+      "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+      "note": "Official notification lists ARKW sale of Shopify Inc. on 2026-12-23. Trade notifications are unofficial, unreconciled and not comprehensive."
+    },
+    {
+      "date": "2026-12-23",
+      "manager": "ARK",
+      "vehicle": "ARKW",
+      "ticker": "ANT",
+      "action": "Sell",
+      "sizeValue": "10463 shares",
+      "weightChange": "0.1015% ETF",
+      "source": "ARK Latest Trade File",
+      "sourceType": "official file",
+      "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+      "note": "Official notification lists ARKW sale of Anthropic, PBC on 2026-12-23. Trade notifications are unofficial, unreconciled and not comprehensive."
+    },
     {
       "date": "2026-12-21",
       "manager": "ARK",
@@ -7095,6 +7173,27 @@
       ],
       "evidence": [
         {
+          "date": "2026-12-23",
+          "source": "ARK Latest Trade File",
+          "type": "official file",
+          "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+          "fact": "December 23 notifications show ARKK and ARKW both buying TSM, while ARKK bought CRSP and ARKK/ARKW sold SHOP; ARKW also sold Anthropic. The two-fund TSM add keeps leading-edge semiconductor capacity in the compute chain, while the SHOP/Anthropic reductions show selective funding rather than a clean broad risk-on signal."
+        },
+        {
+          "date": "2026-12-10",
+          "source": "TSMC November 2026 Revenue Report",
+          "type": "official company release",
+          "url": "https://pr.tsmc.com/system/files/newspdf/attachment/cb363a5a49f87b4a8f2c40fc1f2848b6c2271651/November%202026%20%28E%29_final_wmn.pdf",
+          "fact": "TSMC reported November 2026 revenue of approximately NT$561.91 billion, up 63.5% year over year, and January-November revenue up 45.3%. This gives the December 23 TSM adds a current demand anchor without proving ARK motive or valuation."
+        },
+        {
+          "date": "2026-11-10",
+          "source": "TSMC Board of Directors Meeting Resolutions",
+          "type": "official company release",
+          "url": "https://pr.tsmc.com/schinese/news/3352",
+          "fact": "TSMC approved approximately US$40.9 billion of capital appropriations for advanced technology, packaging, fabs, 2027 R&D and sustaining capital, plus up to US$500 million for strategic semiconductor-industry investments. The spending plan supports the physical-capacity angle but does not establish trade causality."
+        },
+        {
           "date": "2026-12-11",
           "source": "ARK Latest Trade File",
           "type": "official file",
@@ -8081,6 +8180,7 @@
       "score": 83,
       "review": "1M",
       "oracleView": "12月21日の二次トラッカーでは、ARKKがACHRを57万0260株買う一方、AMZN・PLTR・META・NVDAを売った。12月17-21日はACHRを3営業日連続で積み増し、流動性の高い大型AI/ソフトウェアを小幅に削る選別的再配分に見えるが、今回の5行は公式.xls本体を直接取得できなかったため暫定扱いであり、広範なリスクオン、取引動機、評価、商業転換は断定できない。",
+      "oracleView": "12月23日の公式通知では、ARKKとARKWがTSMを買い、ARKKがCRSPを買う一方、両ファンドがSHOPを売り、ARKWがAnthropicを売った。12月17-23日はACHRの積み増しと半導体・遺伝子編集への選別的な資本移動が見えるが、公式通知も未照合・非包括的であり、広範なリスクオン、取引動機、評価、商業転換は断定できない。",
       "watchlist": [
         "ABNB",
         "PLTR",
@@ -8144,6 +8244,20 @@
         "SOLQ.U"
       ],
       "evidence": [
+        {
+          "date": "2026-12-23",
+          "source": "ARK Latest Trade File",
+          "type": "official file",
+          "url": "https://etfs.ark-funds.com/hubfs/idt/trades/ARK_Trades.xls",
+          "fact": "December 23 official notifications show a compact rotation: ARKK and ARKW bought TSM, ARKK bought CRSP, both ARKK and ARKW sold SHOP, and ARKW sold Anthropic. The tape continues selective reallocation toward semiconductor capacity and gene-editing exposure while reducing selected software and private-AI exposure; it is not proof of broad risk-on behavior or ARK motive."
+        },
+        {
+          "date": "2026-12-13",
+          "source": "CRISPR Therapeutics Presents Clinical Data for Zugocabtagene Geleucel",
+          "type": "official company release",
+          "url": "https://ir.crisprtx.com/news-releases/news-release-details/crispr-therapeutics-presents-clinical-data-zugocabtagene/",
+          "fact": "CRISPR Therapeutics reported interim zugo-cel data at the recommended Phase 2 dose showing an 87% objective response rate and 67% complete response rate in a high-risk relapsed or refractory large B-cell lymphoma population; the company said the safety profile was consistent with established CD19 CAR-T therapies. The data provide a current clinical anchor for the CRSP buy, not proof of approval, commercialization, valuation or ARK motive."
+        },
         {
           "date": "2026-12-21",
           "source": "ARK Trade Notifications",
@@ -9405,3 +9519,4 @@
     }
   ]
 }
+
