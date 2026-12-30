@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-29",
   "product": "KAIROS",
   "tagline": "The moment before consensus.",
   "watchUniverse": [
@@ -98,6 +98,32 @@
     }
   ],
   "capitalActions": [
+    {
+      "date": "2026-12-28",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "CRSP",
+      "action": "Buy",
+      "sizeValue": "7081 shares",
+      "weightChange": "0.0049% ETF",
+      "source": "ARK ETF Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arketftracker.com/?ranked=all",
+      "note": "Secondary trackers report ARKK buy of 7,081 shares of CRISPR Therapeutics AG on 2026-12-28, following ARKK buys on December 23 and 24. Direct official workbook reconciliation was unavailable; the row is provisional and does not establish ARK motive, clinical success, commercialization or valuation."
+    },
+    {
+      "date": "2026-12-29",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "TSLA",
+      "action": "Sell",
+      "sizeValue": "8682 shares",
+      "weightChange": "0.0595% ETF",
+      "source": "ARK ETF Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arketftracker.com/?ranked=all",
+      "note": "Secondary trackers report ARKK sale of 8,682 shares of Tesla, Inc. on 2026-12-29, estimated at about $3.34M using the trade-date close. Direct official workbook reconciliation was unavailable; the row is provisional and does not establish ARK motive, dollar net flow or broad risk appetite."
+    },
     {
       "date": "2026-12-24",
       "manager": "ARK",
@@ -8212,7 +8238,7 @@
       "category": "fund-flow",
       "score": 83,
       "review": "1M",
-      "oracleView": "12月23日の公式通知では、ARKKとARKWがTSMを買い、ARKKがCRSPを買う一方、両ファンドがSHOPを売り、ARKWがAnthropicを売った。12月17-23日はACHRの積み増しと半導体・遺伝子編集への選別的な資本移動が見えるが、公式通知も未照合・非包括的であり、広範なリスクオン、取引動機、評価、商業転換は断定できない。",
+      "oracleView": "12月23-29日は、TSM・CRSP・ACHRへの選別的な買いと、SHOP・Anthropic・TSLAなどの売りが並ぶ。12月28日のCRSP買いは23・24日に続く3回目だが、12月29日はTSLA売りだけで、選別的な資本移動は見える一方、広範なリスクオン、取引動機、評価、商業転換は断定できない。公式通知も未照合・非包括的であり、今回の2行は二次アーカイブ由来の暫定信号である。",
       "watchlist": [
         "ABNB",
         "PLTR",
@@ -8276,6 +8302,20 @@
         "SOLQ.U"
       ],
       "evidence": [
+        {
+          "date": "2026-12-29",
+          "source": "Cathie's Ark Combined ARK ETF Trades",
+          "type": "secondary tracker",
+          "url": "https://cathiesark.com/ark-funds-combined/trades",
+          "fact": "Cathie's Ark's daily feed shows ARKK selling TSLA on December 29 for about $3.3M; ARK ETF Tracker and other independent trackers report 8,682 shares. Direct official workbook reconciliation is pending, so this remains a provisional single-name trim rather than proof of motive or broad de-risking."
+        },
+        {
+          "date": "2026-12-28",
+          "source": "Cathie's Ark Combined ARK ETF Trades",
+          "type": "secondary tracker",
+          "url": "https://cathiesark.com/ark-funds-combined/trades",
+          "fact": "Cathie's Ark shows ARKK buying CRSP on December 28 for about $280.5K; independent trackers report 7,081 shares. This was the third disclosed ARKK CRSP buy after December 23 and 24, but the trade notice does not explain motive or establish clinical, commercial or valuation conclusions."
+        },
         {
           "date": "2026-12-24",
           "source": "ARK ETF Tracker Daily Trades",
