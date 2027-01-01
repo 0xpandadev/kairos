@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-31",
   "product": "KAIROS",
   "tagline": "The moment before consensus.",
   "watchUniverse": [
@@ -98,6 +98,162 @@
     }
   ],
   "capitalActions": [
+    {
+      "date": "2026-12-30",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "TSLA",
+      "action": "Sell",
+      "sizeValue": "13218 shares",
+      "weightChange": "not independently confirmed",
+      "source": "ARK Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arktracker.org/en/trades/2026-12-31/",
+      "note": "2026-12-30 ARK Tracker position changes reports ARKK reduced Tesla by 13,218 shares. This selected row is provisional because the official workbook was not directly reconciled; it does not establish ARK motive or broad de-risking."
+    },
+    {
+      "date": "2026-12-30",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "SPCX",
+      "action": "Sell",
+      "sizeValue": "9680 shares",
+      "weightChange": "not independently confirmed",
+      "source": "ARK Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arktracker.org/en/trades/2026-12-31/",
+      "note": "2026-12-30 ARK Tracker position changes reports ARKK reduced SpaceX by 9,680 shares. This selected row is provisional and does not establish motive, valuation or net portfolio flow."
+    },
+    {
+      "date": "2026-12-30",
+      "manager": "ARK",
+      "vehicle": "ARKX",
+      "ticker": "RKLB",
+      "action": "Sell",
+      "sizeValue": "16120 shares",
+      "weightChange": "not independently confirmed",
+      "source": "ARK Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arktracker.org/en/trades/2026-12-31/",
+      "note": "2026-12-30 ARK Tracker position changes reports ARKX reduced Rocket Lab by 16,120 shares. This selected row is provisional and is not evidence of a change in the underlying company's operating outlook."
+    },
+    {
+      "date": "2026-12-30",
+      "manager": "ARK",
+      "vehicle": "ARKG",
+      "ticker": "TXG",
+      "action": "Buy",
+      "sizeValue": "11048 shares",
+      "weightChange": "not independently confirmed",
+      "source": "ARK Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arktracker.org/en/trades/2026-12-31/",
+      "note": "2026-12-30 ARK Tracker position changes reports ARKG added 11,048 10x Genomics shares. This selected row is provisional and does not establish ARK motive or clinical/commercial progress."
+    },
+    {
+      "date": "2026-12-30",
+      "manager": "ARK",
+      "vehicle": "ARKG",
+      "ticker": "TEM",
+      "action": "Buy",
+      "sizeValue": "12124 shares",
+      "weightChange": "not independently confirmed",
+      "source": "ARK Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arktracker.org/en/trades/2026-12-31/",
+      "note": "2026-12-30 ARK Tracker position changes reports ARKG added 12,124 Tempus AI shares. This selected row is provisional and does not establish ARK motive or valuation."
+    },
+    {
+      "date": "2026-12-31",
+      "manager": "ARK",
+      "vehicle": "ARKQ",
+      "ticker": "LUNR",
+      "action": "Sell",
+      "sizeValue": "380624 shares",
+      "weightChange": "not independently confirmed",
+      "source": "ARK Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arktracker.org/en/trades/2026-12-31/",
+      "note": "2026-12-31 ARK Tracker position changes reports ARKQ reduced Intuitive Machines by 380,624 shares. This selected row is provisional and does not establish motive or a full exit."
+    },
+    {
+      "date": "2026-12-31",
+      "manager": "ARK",
+      "vehicle": "ARKQ",
+      "ticker": "RKLB",
+      "action": "Buy",
+      "sizeValue": "54359 shares",
+      "weightChange": "not independently confirmed",
+      "source": "ARK Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arktracker.org/en/trades/2026-12-31/",
+      "note": "2026-12-31 ARK Tracker position changes reports ARKQ added 54,359 Rocket Lab shares. This selected row is provisional and does not establish motive or a broad defense/space allocation."
+    },
+    {
+      "date": "2026-12-31",
+      "manager": "ARK",
+      "vehicle": "ARKX",
+      "ticker": "RKLB",
+      "action": "Buy",
+      "sizeValue": "23108 shares",
+      "weightChange": "not independently confirmed",
+      "source": "ARK Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arktracker.org/en/trades/2026-12-31/",
+      "note": "2026-12-31 ARK Tracker position changes reports ARKX added 23,108 Rocket Lab shares. This selected row is provisional and does not establish motive or operating success."
+    },
+    {
+      "date": "2026-12-31",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "SPCX",
+      "action": "Buy",
+      "sizeValue": "9680 shares",
+      "weightChange": "not independently confirmed",
+      "source": "ARK Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arktracker.org/en/trades/2026-12-31/",
+      "note": "2026-12-31 ARK Tracker position changes reports ARKK added 9,680 SpaceX shares. This selected row is provisional and does not establish motive or valuation."
+    },
+    {
+      "date": "2026-12-31",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "CRCL",
+      "action": "Buy",
+      "sizeValue": "11560 shares",
+      "weightChange": "not independently confirmed",
+      "source": "ARK Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arktracker.org/en/trades/2026-12-31/",
+      "note": "2026-12-31 ARK Tracker position changes reports ARKK added 11,560 Circle shares. This selected row is provisional and does not establish stablecoin adoption or ARK motive."
+    },
+    {
+      "date": "2026-12-31",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "COIN",
+      "action": "Buy",
+      "sizeValue": "4924 shares",
+      "weightChange": "not independently confirmed",
+      "source": "ARK Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arktracker.org/en/trades/2026-12-31/",
+      "note": "2026-12-31 ARK Tracker position changes reports ARKK added 4,924 Coinbase shares. This selected row is provisional and does not establish crypto-market outlook or motive."
+    },
+    {
+      "date": "2026-12-31",
+      "manager": "ARK",
+      "vehicle": "ARKK",
+      "ticker": "CRSP",
+      "action": "Buy",
+      "sizeValue": "9428 shares",
+      "weightChange": "not independently confirmed",
+      "source": "ARK Tracker",
+      "sourceType": "secondary tracker",
+      "url": "https://arktracker.org/en/trades/2026-12-31/",
+      "note": "2026-12-31 ARK Tracker position changes reports ARKK added 9,428 CRISPR Therapeutics shares. This selected row is provisional and does not establish clinical success, commercialization or valuation."
+    },
     {
       "date": "2026-12-28",
       "manager": "ARK",
@@ -8238,7 +8394,7 @@
       "category": "fund-flow",
       "score": 83,
       "review": "1M",
-      "oracleView": "12月23-29日は、TSM・CRSP・ACHRへの選別的な買いと、SHOP・Anthropic・TSLAなどの売りが並ぶ。12月28日のCRSP買いは23・24日に続く3回目だが、12月29日はTSLA売りだけで、選別的な資本移動は見える一方、広範なリスクオン、取引動機、評価、商業転換は断定できない。公式通知も未照合・非包括的であり、今回の2行は二次アーカイブ由来の暫定信号である。",
+      "oracleView": "12月23-31日は、TSM・CRSP・RKLB・SPCX・CRCL・COINへの選別的な買いと、SHOP・Anthropic・TSLA・LUNRなどの売りが並ぶ。年末に宇宙/防衛と暗号資産・ゲノムの小口追加が重なったが、公式通知未照合かつ二次アーカイブ中心のため、広範なリスクオン、取引動機、評価、臨床・商業転換は断定できない。",
       "watchlist": [
         "ABNB",
         "PLTR",
@@ -8302,6 +8458,20 @@
         "SOLQ.U"
       ],
       "evidence": [
+        {
+          "date": "2026-12-31",
+          "source": "ARK Tracker 2026-12-31 position changes",
+          "type": "secondary tracker",
+          "url": "https://arktracker.org/en/trades/2026-12-31/",
+          "fact": "The tracker reports 111 selected position changes on December 31, with 41 increases, 70 reductions and estimated net +$3.60M. Larger selected changes included ARKQ reducing LUNR by 380,624 shares while ARKQ and ARKX added RKLB, and ARKK added SPCX, CRCL, COIN and CRSP. These are provisional archive signals, not proof of motive, net flow or broad risk-on behavior."
+        },
+        {
+          "date": "2026-12-30",
+          "source": "ARK Tracker 2026-12-30 position changes",
+          "type": "secondary tracker",
+          "url": "https://arktracker.org/en/trades/2026-12-30/",
+          "fact": "The tracker reports 140 selected position changes on December 30, with 33 increases, 107 reductions and estimated net -$28.26M. Larger selected changes included ARKK reducing TSLA and SPCX, ARKX reducing RKLB, while ARKG added TXG and TEM. These are provisional archive signals, not proof of motive or broad de-risking."
+        },
         {
           "date": "2026-12-29",
           "source": "Cathie's Ark Combined ARK ETF Trades",
